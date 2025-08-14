@@ -1,0 +1,39 @@
+{
+  "_name_or_path": "ZeusMM",
+  "architectures": [
+    "ZeusForCausalLM"
+  ],
+  "audio_latents": 32,
+  "audio_model_name": null,
+  "auto_map": {
+    "AutoConfig": "zeus_mm.ZeusMMConfig",
+    "AutoModelForCausalLM": "zeus_mm.ZeusForCausalLM"
+  },
+  "d_audio": 768,
+  "d_ff": 2048,
+  "d_model": 512,
+  "d_retrieval": 768,
+  "d_vision": 768,
+  "dropout": 0.1,
+  "film_hidden": 1024,
+  "image_latents": 32,
+  "initializer_range": 0.02,
+  "is_decoder": true,
+  "model_type": "zeusmm",
+  "n_heads": 8,
+  "n_layers": 6,
+  "num_experts": 4,
+  "retr_latents": 64,
+  "retrieval_model_name": null,
+  "rope_role_scales": [
+    0.95,
+    1.0,
+    1.05
+  ],
+  "rope_theta": 10000.0,
+  "router_hidden": 256,
+  "torch_dtype": "float32",
+  "transformers_version": "4.43.3",
+  "vision_model_name": null,
+  "vocab_size": 50267
+}
